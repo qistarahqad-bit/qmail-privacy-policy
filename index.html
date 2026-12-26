@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Qmail Privacy Policy</title>
-<meta name="description" content="Privacy Policy for Qmail, the email app for authorized Qistarah Group employees.">
+<meta name="description" content="Privacy Policy for Qmail, the email app for Qistarah Tech and ShevaBD email accounts.">
 <link rel="canonical" href="https://qistarahqad-bit.github.io/qmail-privacy-policy/">
 <style>
   :root {
@@ -112,12 +112,12 @@
 <header>
   <div class="inner">
     <h1>Qmail Privacy Policy</h1>
-    <p>Qmail email app for Android &middot; Qistarah Group</p>
+    <p>Qmail email app for Android &middot; Qistarah Tech</p>
   </div>
 </header>
 
 <main id="content">
-  <p class="meta">Effective date: <time datetime="2026-10-25">25 October 2026</time> &middot; Applies to Qmail for Android, version 2.0</p>
+  <p class="meta">Effective date: <time datetime="2026-12-26">26 December 2026</time> &middot; Applies to Qmail for Android, version 2.0 (build 3) and later</p>
 
   <nav class="toc" aria-labelledby="toc-title">
     <h2 id="toc-title">Contents</h2>
@@ -142,8 +142,8 @@
   <section id="who-we-are" aria-labelledby="h-who-we-are">
     <h2 id="h-who-we-are">1. Who we are</h2>
     <p>
-      Qmail for Android (&ldquo;Qmail&rdquo;, &ldquo;the app&rdquo;) is published by Qistarah Group
-      (&ldquo;Qistarah Group&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;). Our office is at Apt B/5, Level 05,
+      Qmail for Android (&ldquo;Qmail&rdquo;, &ldquo;the app&rdquo;) is published by Qistarah Tech
+      (&ldquo;Qistarah Tech&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;). Our office is at Apt B/5, Level 05,
       House 33, Road 1/A, Block J, Baridhara, Dhaka &ndash; 1212, Bangladesh.
     </p>
     <p>
@@ -155,9 +155,15 @@
   <section id="about" aria-labelledby="h-about">
     <h2 id="h-about">2. What Qmail is and who it is for</h2>
     <p>
-      Qmail is an email app for authorized Qistarah Group employees. It connects only to Qistarah Group&rsquo;s mail
-      server, <code>mx2.trackitbd.email</code>, which is owned by Qistarah Group. You sign in with the work email
-      address and password that Qistarah Group has given you. Qmail does not create email accounts and cannot be used
+      Qmail is for people who have an email account on one of two mail servers:
+    </p>
+    <ul>
+      <li><code>mx2.trackitbd.email</code>, owned by Qistarah Tech, for authorized Qistarah Tech staff; and</li>
+      <li><code>mail.shevabd.org</code>, for ShevaBD email accounts, hosted and managed by Qistarah Tech.</li>
+    </ul>
+    <p>
+      The domain of your email address decides which server the app uses. You sign in with the email address and
+      password that you have been given for that account. Qmail does not create email accounts and cannot be used
       with other email providers.
     </p>
     <p>
@@ -176,7 +182,7 @@
       </thead>
       <tbody>
         <tr>
-          <td data-label="Information">Your work email address and password</td>
+          <td data-label="Information">Your email address and password</td>
           <td data-label="Why the app uses it">To sign in to your mail account</td>
           <td data-label="Where it goes and where it is kept">Sent to the mail server each time the app connects; stored on your device</td>
         </tr>
@@ -214,7 +220,7 @@
     </table>
     <p>
       The app does not collect your location and does not use an advertising ID. Other than the connections described
-      in section 5, the app does not send information to Qistarah Group or to anyone else.
+      in section 5, the app does not send information to Qistarah Tech or to anyone else.
     </p>
   </section>
 
@@ -234,7 +240,7 @@
   <section id="connections" aria-labelledby="h-connections">
     <h2 id="h-connections">5. Network connections</h2>
     <ul>
-      <li>Qmail connects to <code>mx2.trackitbd.email</code> to receive mail (IMAP, port 993) and to send mail (SMTP, port 465).</li>
+      <li>Qmail connects to one mail server for your account, <code>mx2.trackitbd.email</code> or <code>mail.shevabd.org</code>, to receive mail (IMAP, port 993) and to send mail (SMTP, port 465).</li>
       <li>Images embedded in emails are not loaded by default. If you choose to show them, they are loaded from the internet. The servers that host the images can then see your device&rsquo;s IP address and that the message was opened. Images served over plain <code>http://</code> are loaded without encryption.</li>
       <li>Links in emails open in another app, such as your browser, only when you tap them.</li>
       <li>If you set up OpenPGP, the app exchanges data with the separate OpenPGP app that you installed and selected.</li>
@@ -245,17 +251,17 @@
     <h2 id="h-security">6. Security</h2>
     <ul>
       <li>Both connections to the mail server are encrypted with TLS by default.</li>
-      <li>The outgoing mail (SMTP) connection checks the mail server&rsquo;s security certificate against the certificates trusted by your device.</li>
+      <li>The app checks the mail server&rsquo;s security certificate against the certificates trusted by your device, for incoming and outgoing mail, with the one exception below.</li>
     </ul>
     <p class="important">
-      <strong>Current limitation:</strong> as of the effective date of this policy, the incoming mail (IMAP) connection
-      does <strong>not</strong> verify the mail server&rsquo;s security certificate. The connection is still encrypted,
-      but the app cannot detect someone on the network who impersonates the mail server, who could then read the
-      password and mail sent over that connection. We will update the app and this policy when certificate
-      verification is in place. Until then, avoid using Qmail on networks you do not trust.
+      <strong>Exception:</strong> the certificate of the incoming mail server <code>mx2.trackitbd.email</code> has
+      expired. For the incoming mail connection to that server only, the app accepts that one specific certificate;
+      any other certificate must pass normal verification. An expired certificate can no longer be revoked if its key
+      is compromised. This applies from version 2.0 (build 3). Earlier builds do not check the incoming mail
+      certificate, so please update.
     </p>
     <ul>
-      <li>If you change the outgoing server settings yourself, the app allows you to accept a certificate that it cannot verify, or to choose an unencrypted connection. Do not do this unless Qistarah Group&rsquo;s IT staff ask you to.</li>
+      <li>If you change the server settings yourself, the app allows you to accept a certificate that it cannot verify, or to choose an unencrypted connection. Do not do this unless your account administrator asks you to.</li>
       <li>Qmail does not provide end-to-end encryption. End-to-end encryption is available only if you set up OpenPGP with a separate OpenPGP app.</li>
       <li>Your password, settings and downloaded mail are stored in the app&rsquo;s private storage on your device. The app does not add its own encryption to this data; it relies on Android&rsquo;s app sandbox and on device encryption where available. Protect your device with a screen lock.</li>
       <li>Android cloud backup of the app&rsquo;s data is turned off. Some Android devices can still copy app data directly to a new device during device-to-device transfer.</li>
@@ -270,7 +276,7 @@
     </p>
     <p>Information leaves the app only:</p>
     <ul>
-      <li>to Qistarah Group&rsquo;s mail server, as described in sections 3 and 5;</li>
+      <li>to the mail server for your account, as described in sections 3 and 5;</li>
       <li>to the recipients of the messages you send;</li>
       <li>to the servers that host remote images, if you choose to show them; and</li>
       <li>to other apps when you choose, for example when you open or share an attachment or a link, export a file, or use OpenPGP.</li>
@@ -280,20 +286,20 @@
   <section id="server" aria-labelledby="h-server">
     <h2 id="h-server">8. Mail on the server</h2>
     <p>
-      Your work mailbox is stored on Qistarah Group&rsquo;s mail server, not in the app. The app keeps copies of the
-      mail it downloads, but the mailbox on the server remains the main record of your work email.
+      Your mailbox is stored on the mail server, not in the app. The app keeps copies of the mail it downloads, but
+      the mailbox on the server remains the main record of your email.
     </p>
     <p>
-      How mail is stored, protected, backed up and retained on the server is not determined by the Qmail app. It is
-      managed by Qistarah Group as part of its work email service and is subject to Qistarah Group&rsquo;s internal
-      policies. This policy does not state a fixed retention period or backup schedule for the server. For
+      How mail is stored, protected, backed up and retained on the server is not determined by the Qmail app. Both
+      mail servers are managed by Qistarah Tech. ShevaBD email accounts belong to ShevaBD, whose own rules may also
+      apply. This policy does not state a fixed retention period or backup schedule for either server. For
       information about how your mailbox is handled on the server, contact
       <a href="mailto:info@qistarah.com">info@qistarah.com</a>.
     </p>
     <p>
-      When your employment or authorization ends, Qistarah Group may disable or remove your work email account. The app
-      then can no longer connect to it. Mail that the app has already downloaded stays on your device until you remove
-      the account from the app or uninstall the app.
+      If your authorization to use an account ends, the account may be disabled or removed. The app then can no
+      longer connect to it. Mail that the app has already downloaded stays on your device until you remove the
+      account from the app or uninstall the app.
     </p>
   </section>
 
@@ -310,7 +316,7 @@
     <ul>
       <li><strong>Removing an account from the app does not delete your mailbox or any messages stored on the mail server.</strong></li>
       <li>When you delete a message in Qmail, the app asks the server to delete it according to your account&rsquo;s settings, for example by first moving it to the Trash folder.</li>
-      <li>Retention and deletion of mail on the server, including any server backups, are handled by Qistarah Group as described in section 8. To ask about deleting server-side data, contact <a href="mailto:info@qistarah.com">info@qistarah.com</a>.</li>
+      <li>Retention and deletion of mail on the server, including any server backups, are handled as described in section 8. To ask about deleting server-side data, contact <a href="mailto:info@qistarah.com">info@qistarah.com</a>.</li>
     </ul>
   </section>
 
@@ -327,7 +333,7 @@
   <section id="children" aria-labelledby="h-children">
     <h2 id="h-children">11. Children</h2>
     <p>
-      Qmail is intended only for authorized Qistarah Group employees. It is not directed at children, and we do not
+      Qmail is intended only for authorized holders of the email accounts described in section 2. It is not directed at children, and we do not
       knowingly collect information from children through the app.
     </p>
   </section>
@@ -342,24 +348,24 @@
     </ul>
     <p>
       To ask about, access, correct or delete personal information related to your use of Qmail, contact
-      <a href="mailto:info@qistarah.com">info@qistarah.com</a>. Because your work email account is provided and
-      managed by Qistarah Group, some requests, such as deleting a mailbox on the server, are handled under Qistarah
-      Group&rsquo;s internal policies and any legal obligations that apply.
+      <a href="mailto:info@qistarah.com">info@qistarah.com</a>. Because your email account is provided and managed
+      for you, some requests, such as deleting a mailbox on the server, are handled under the internal policies of
+      Qistarah Tech or, for ShevaBD accounts, ShevaBD, and any legal obligations that apply.
     </p>
   </section>
 
   <section id="changes" aria-labelledby="h-changes">
     <h2 id="h-changes">13. Changes to this policy</h2>
     <p>
-      We may update this policy, for example when the app changes or when the IMAP security limitation described in
-      section 6 is resolved. The updated policy will be published on this page with a new effective date.
+      We may update this policy, for example when the app changes or when the certificate exception described in
+      section 6 is removed. The updated policy will be published on this page with a new effective date.
     </p>
   </section>
 
   <section id="contact" aria-labelledby="h-contact">
     <h2 id="h-contact">14. Contact us</h2>
     <address>
-      Qistarah Group<br>
+      Qistarah Tech<br>
       Apt B/5, Level 05, House 33, Road 1/A, Block J, Baridhara, Dhaka &ndash; 1212, Bangladesh<br>
       Email: <a href="mailto:info@qistarah.com">info@qistarah.com</a><br>
       Website: <a href="https://qistarah.com/">qistarah.com</a>
@@ -367,6 +373,6 @@
   </section>
 </main>
 
-<footer>&copy; 2026 Qistarah Group</footer>
+<footer>&copy; 2026 Qistarah Tech</footer>
 </body>
 </html>
